@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Exa:wght@100..900&family=Rammetto+One&family=Syne:wght@400..800&display=swap');
+
+@import "tailwindcss";
+
+
+body {
+  font-family: 'Syne', sans-serif;
+  width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+
+}
+
+
+.lexend {
+  font-family: "Lexend Exa", sans-serif;
+}
+
+.rammetto {
+  font-family: "Rammetto One", sans-serif;
+}
+
+.inset-text {
+  color: transparent;
+  background-image: url('/public/mixfruit.jpg');
+  background-clip: text;
+  -webkit-background-clip: text;
+  background-size: cover;
+  background-position: center;
+
+}
+
+
+
+.list-wrapper {
+  @apply bg-[#CAF588] rounded-full border-[.5vw] border-[#d4f7a0] mx-auto max-w-7xl md:py-8 py-5 md:px-10 px-5 ;
+
+  p {
+    @apply text-[#067300];
+  }
+}
+.spacer-border {
+        @apply absolute right-0 top-1/2 transform -translate-y-1/2 md:h-24 h-16 w-px bg-[#C89C6E];
+      }
+
+.scroll-row {
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+}
+
+.scroll-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* LEFT moving */
+.scroll-left .scroll-content {
+  animation: scrollLeft 40s linear infinite;
+}
+
+/* RIGHT moving */
+.scroll-right .scroll-content {
+  animation: scrollRight 40s linear infinite;
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0%);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scrollRight {
+  0% {
+    transform: translateX(-50%);
+  }
+
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.wiggle {
+  animation: wiggle 2s infinite;
+}
+
+@keyframes wiggle {
+
+  0%,
+  100% {
+    transform: rotate(-3deg);
+  }
+
+  50% {
+    transform: rotate(3deg);
+  }
+}
